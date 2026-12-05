@@ -735,11 +735,11 @@
     "rss": "https://somoe.xyz/rss.xml"
   },
   {
-    "name": "HJ",
-    "url": "https://blog.hjz0713.cn/",
-    "avatar": "https://www.google.com/s2/favicons?domain=blog.hjz0713.cn&sz=128",
-    "description": "Never stop discovering!",
-    "rss": "https://blog.hjz0713.cn/feed/"
+    "name": "HJZ的博客",
+    "url": "https://blog.hjz0713.cn/link",
+    "avatar": "https://weavatar.com/avatar/2ddd2cb4d15204b23755bba673965f4d98a11d2cb7f787bee2e87b7d4f909e62",
+    "description": "Never stop thinking!",
+    "rss": "https://blog.hjz0713.cn/atom.xml"
   },
   {
     "name": "睿朗的小窝",

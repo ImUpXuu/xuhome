@@ -39,7 +39,7 @@ category: "随笔"
 
 涉事站点：[博客雷达](https://rss.nooj.cn/) 
 
-这个站的ua blogradar 建议使用投毒的rss
+这个站的ua blogradar 建议直接屏蔽
 
 我打算维护一个列表，就是列出来哪些使用nofollow的聚合UA和源站ip 然后由ai自动更新这个列表，可供大家自动屏蔽
 
