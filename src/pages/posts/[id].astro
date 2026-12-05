@@ -99,7 +99,12 @@ const relatedPosts = (() => {
             <div>
               <h1 class="text-xl sm:text-2xl md:text-3xl font-black text-[#0284c7] mb-4 leading-tight">{post.title}</h1>
               <div class="flex flex-wrap items-center gap-3.5 justify-center md:justify-start">
-                <span class="text-slate-500 dark:text-slate-400 font-extrabold font-mono text-sm">{post.date}</span>
+                {/* 可见日期二选一：有 updated 只显示「最后更新于」，避免爬虫误判重复内容 */}
+                {post.updated ? (
+                  <span class="text-slate-500 dark:text-slate-400 font-extrabold font-mono text-sm">{i18nConfig.post.updatedTitle} {post.updated}</span>
+                ) : (
+                  <span class="text-slate-500 dark:text-slate-400 font-extrabold font-mono text-sm">{post.date}</span>
+                )}
                 <span class="text-slate-500 dark:text-slate-400 font-extrabold font-mono text-sm">/ {i18nConfig.post.readingTime} {readTime} {i18nConfig.post.readingTimeUnit}</span>
                 <PageViews path={post.slug} client:idle />
                 
@@ -175,8 +180,8 @@ const relatedPosts = (() => {
                 <div class="font-extrabold text-[#0284c7] hover:translate-x-0.5 transition-transform">{siteConfig.author}</div>
               </div>
               <div>
-                <div class="text-slate-400 font-bold mb-1 uppercase tracking-wider">{i18nConfig.post.publishedTitle}</div>
-                <div class="font-mono font-bold text-slate-600">{post.date}</div>
+                <div class="text-slate-400 font-bold mb-1 uppercase tracking-wider">{post.updated ? i18nConfig.post.updatedTitle : i18nConfig.post.publishedTitle}</div>
+                <div class="font-mono font-bold text-slate-600">{post.updated || post.date}</div>
               </div>
               <div>
                 <div class="text-slate-400 font-bold mb-1 uppercase tracking-wider">{i18nConfig.post.licenseTitle}</div>

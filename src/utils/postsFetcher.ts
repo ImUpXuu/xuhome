@@ -7,6 +7,9 @@ export interface PostItem {
   title: string;
   date: string;
   dateISO: string;
+  /** frontmatter updated：仅日期 YYYY-MM-DD；无则 null */
+  updated: string | null;
+  updatedISO: string | null;
   content: string;
   description: string;
   img: string;
@@ -20,12 +23,40 @@ export interface TalkItem {
   slug: string;
   title: string;
   date: string;
+  dateISO: string;
+  /** frontmatter updated：仅日期 YYYY-MM-DD；无则 null */
+  updated: string | null;
+  updatedISO: string | null;
   content: string;
   tags: string[];
   location: string;
   weather: string;
   mood: string;
   device: string;
+}
+
+/**
+ * 把 frontmatter 日期统一格式化。js-yaml 把北京墙钟误存为 UTC 实例；
+ * 用 UTC getter 保证任何构建机时区下输出一致
+ * （本地时区 getter 在 UTC+8 机器上会把日期 +1 天）。
+ */
+function formatDate(raw: any): string | null {
+  if (!raw) return null;
+  const d = new Date(raw);
+  if (isNaN(d.getTime())) return null;
+  const year = d.getUTCFullYear();
+  const month = String(d.getUTCMonth() + 1).padStart(2, '0');
+  const day = String(d.getUTCDate()).padStart(2, '0');
+  const hours = String(d.getUTCHours()).padStart(2, '0');
+  const minutes = String(d.getUTCMinutes()).padStart(2, '0');
+  const seconds = String(d.getUTCSeconds()).padStart(2, '0');
+  return `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
+}
+
+/** updated 只展示日期部分（YYYY-MM-DD），用于「最后更新于」 */
+function formatDateOnly(raw: any): string | null {
+  const full = formatDate(raw);
+  return full ? full.slice(0, 10) : null;
 }
 
 export async function getProcessedPosts(): Promise<PostItem[]> {
@@ -57,18 +88,8 @@ export async function getProcessedPosts(): Promise<PostItem[]> {
     let parsedDate = '未知时间';
     const rawDate = data.date || data.published;
     if (rawDate) {
-      const d = new Date(rawDate);
-      if (!isNaN(d.getTime())) {
-        // js-yaml 把北京墙钟误存为 UTC 实例；用 UTC getter 保证任何构建机时区下输出一致
-        // （本地时区 getter 在 UTC+8 机器上会把日期 +1 天）
-        const year = d.getUTCFullYear();
-        const month = String(d.getUTCMonth() + 1).padStart(2, '0');
-        const day = String(d.getUTCDate()).padStart(2, '0');
-        const hours = String(d.getUTCHours()).padStart(2, '0');
-        const minutes = String(d.getUTCMinutes()).padStart(2, '0');
-        const seconds = String(d.getUTCSeconds()).padStart(2, '0');
-        parsedDate = `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
-      }
+      const formatted = formatDate(rawDate);
+      if (formatted) parsedDate = formatted;
     }
 
     let customSlug = post.slug || post.id;
@@ -105,6 +126,8 @@ export async function getProcessedPosts(): Promise<PostItem[]> {
       title: data.title || '无标题文章',
       date: parsedDate,
       dateISO: parsedDate.replace(' ', 'T'),
+      updated: formatDateOnly(data.updated),
+      updatedISO: formatDateOnly(data.updated),
       content: post.body || '',
       description: (() => {
         let desc = data.description || data.summary || '';
@@ -147,17 +170,9 @@ export async function getProcessedTalks(): Promise<TalkItem[]> {
     
     let parsedDate = '未知时间';
     if (data.date) {
-      const d = new Date(data.date);
-      if (!isNaN(d.getTime())) {
-        // 同上：UTC getter 保证构建机时区无关
-        const year = d.getUTCFullYear();
-        const month = String(d.getUTCMonth() + 1).padStart(2, '0');
-        const day = String(d.getUTCDate()).padStart(2, '0');
-        const hours = String(d.getUTCHours()).padStart(2, '0');
-        const minutes = String(d.getUTCMinutes()).padStart(2, '0');
-        const seconds = String(d.getUTCSeconds()).padStart(2, '0');
-        parsedDate = `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
-      }
+      // 同上：UTC getter 保证构建机时区无关
+      const formatted = formatDate(data.date);
+      if (formatted) parsedDate = formatted;
     }
 
     let customSlug = talk.slug || talk.id;
@@ -179,6 +194,9 @@ export async function getProcessedTalks(): Promise<TalkItem[]> {
       slug: customSlug,
       title: data.title || '日常动态',
       date: parsedDate,
+      dateISO: parsedDate.replace(' ', 'T'),
+      updated: formatDateOnly(data.updated),
+      updatedISO: formatDateOnly(data.updated),
       content: talk.body || '',
       tags,
       location: data.location || '',

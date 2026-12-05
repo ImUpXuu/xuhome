@@ -422,6 +422,7 @@ export const i18nConfig = {
     readingTimeUnit: "分钟",
     copyrightTitle: "作者",
     publishedTitle: "发布于",
+    updatedTitle: "最后更新于",
     licenseTitle: "许可协议",
     relatedPosts: "相关文章",
     prevPost: "上一篇",

@@ -27,7 +27,15 @@ interface Props {
   image?: string;
   categoryName?: string | null;
   tagName?: string | null;
-  post?: { title: string; date: string; dateISO?: string; keywords?: string[] } | null;
+  post?: {
+    title: string;
+    date: string;
+    dateISO?: string;
+    /** frontmatter updated：YYYY-MM-DD；无则回退 date */
+    updated?: string | null;
+    updatedISO?: string | null;
+    keywords?: string[];
+  } | null;
   keywords?: string[] | null;
   isTalk?: boolean;
   postsCount?: number;
@@ -113,6 +121,7 @@ const isMusicPage = Astro.url.pathname === '/music' || Astro.url.pathname.starts
     <meta property="og:locale:alternate" content="zh_CN" />
     <meta property="og:url" content={canonicalURL} />
     {post && <meta property="article:published_time" content={post.dateISO || post.date} />}
+    {post && <meta property="article:modified_time" content={post.updatedISO || post.updated || post.dateISO || post.date} />}
     
     {/* Twitter Card Tags */}
     <meta name="twitter:card" content="summary_large_image" />
@@ -151,6 +160,7 @@ const isMusicPage = Astro.url.pathname === '/music' || Astro.url.pathname.starts
           "description": pageDescription,
           "image": resolvedImage,
           "datePublished": post.dateISO || post.date,
+          "dateModified": post.updatedISO || post.updated || post.dateISO || post.date,
           "author": {
             "@type": "Person",
             "name": siteConfig.author,

@@ -39,6 +39,7 @@ const talksCollection = defineCollection({
   schema: z.object({
     title: z.string().nullish(),
     date: z.coerce.date().nullish(),
+    updated: z.coerce.date().nullish(),
     tags: z.union([z.array(z.string()), z.string()]).nullish(),
     location: z.string().nullish(),
     weather: z.string().nullish(),

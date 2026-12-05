@@ -97,7 +97,11 @@
             </span>
          </div>
          <div class="flex items-center gap-2 mt-1 leading-none">
-            <span class="text-xs text-slate-500 font-mono font-bold">{talk.date}</span>
+            {#if talk.updated}
+              <span class="text-xs text-slate-500 font-mono font-bold">最后更新于 {talk.updated}</span>
+            {:else}
+              <span class="text-xs text-slate-500 font-mono font-bold">{talk.date}</span>
+            {/if}
             <PageViews path={`/talk/${talk.slug}`} />
          </div>
       </div>
