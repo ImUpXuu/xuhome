@@ -1,6 +1,7 @@
 ---
 title: 7days
 date: 2026-06-16 06:21:43
+updated: 2026-12-05
 tags: []
 ---
 

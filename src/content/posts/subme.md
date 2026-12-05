@@ -2,6 +2,7 @@
 title: 如何订阅本站通过邮箱 快速获取最新文章！
 keywords: ["邮件订阅", "博客订阅", "RSS", "邮件通知"]
 published: 2026-05-10 21:00:00
+updated: 2026-12-05
 description: 如何订阅本站通过邮箱 快速获取最新文章！无需额外注册账号
 tags: ["工具"]
 category: 技术

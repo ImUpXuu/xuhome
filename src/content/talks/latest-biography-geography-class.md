@@ -1,6 +1,7 @@
 ---
 title: latest-biography-geography-class
 date: 2026-06-11 06:33:44
+updated: 2026-12-05
 tags: []
 ---
 

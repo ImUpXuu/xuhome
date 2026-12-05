@@ -1,6 +1,7 @@
 ---
 title: "永远是多远"
 published: 2026-09-26 11:08:09
+updated: 2026-12-05
 description: "没有刻度可以丈量它。"
 tags: []
 category: "情感"

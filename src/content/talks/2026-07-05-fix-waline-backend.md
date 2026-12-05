@@ -1,6 +1,7 @@
 ---
 title: "fix-waline-backend"
 date: "2026-07-05 21:24:13"
+updated: 2026-12-05
 ---
 
 最近考完试修了一下评论，那你可能会问了 UPXUU你这用的waline都是serverless，怎么炸的呢。

@@ -1,6 +1,7 @@
 ---
 title: 为什么，我们希望被看见——浅谈upxuu的建站心得
 published: "2026-08-29 14:15:33"
+updated: 2026-12-05
 category: 生活
 description: 从初一手搓HTML小网站，到WordPress、Cloudflare Run，再到纯手搓Astro主题——记录upxuu博客的诞生与成长，以及一个初中生对'被看见'的执着。
 tags: [博客, 建站, Astro, SEO, 成长, upxuu]

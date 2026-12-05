@@ -3,6 +3,7 @@ title: "美团送了2000w token?! Longcat 2.0体验"
 keywords: ["Longcat", "美团", "AI", "大模型", "免费token", "缓存命中"]
 description: "美团Longcat 2.0模型体验：2000w免费token，缓存命中免费，实测缓存命中率96%以上，响应速度比英伟达免费平台快很多。"
 published: 2026-08-29 12:17:13
+updated: 2026-12-05
 slug: longcat-2
 tags: ["AI", "技术"]
 categories: ["技术"]

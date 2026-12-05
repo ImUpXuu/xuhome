@@ -2,6 +2,7 @@
 title: "一文讲透英伟达免费模型的白嫖技巧,零成本蹬顶级模型之nvida 的minimax m3"
 keywords: ["英伟达", "NVIDIA NIM", "minimax m3", "免费模型", "白嫖", "AI"]
 published: 2026-08-25 09:14:15
+updated: 2026-12-05
 description: "英伟达 NIM 平台 minimax m3 模型实测:首字节约 5s 但吞吐量可达 100 tok/s;附白嫖免费顶级开源模型的几个实战技巧,以及我的公益中转 ai.love7.top。"
 tags: []
 category: "技术"

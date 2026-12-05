@@ -3,6 +3,7 @@ title: 把 PCL 关掉的下载功能接回来：fixpcl 的逆向分析与 IL 手
 keywords: ["PCL", "Plain Craft Launcher", "Minecraft", "逆向", "IL补丁", "dnlib", "ILSpy", ".NET", "fixpcl", "反编译"]
 description: PCL 2.99.0.0 以"遵守相关法律法规"为由关闭了 MC 下载功能。本文记录完整的分析过程：从版本 diff 定位到编译期常量折叠，确认二进制中幸存的安装链路，用 dnlib 做六处 IL 手术恢复功能并禁用自更新，最终打包成双击即用的单文件工具。
 published: 2026-10-24 15:30:00
+updated: 2026-12-05
 slug: fixpcl-pcl-299-download-restore
 tags: ["逆向", ".NET", "Minecraft"]
 categories:

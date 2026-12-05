@@ -1,6 +1,7 @@
 ---
 title: "一行gh cli 我的一百个star没了！"
 published: 2026-10-03 08:34:06
+updated: 2026-12-05
 description: "我在写这篇文章时已经要崩溃了，glm一行命令，我的一个就差一个star就100的仓库被设为了私有"
 tags: []
 category: "技术"

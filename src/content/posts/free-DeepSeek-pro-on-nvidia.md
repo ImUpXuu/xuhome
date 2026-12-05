@@ -1,6 +1,7 @@
 ---
 title: "免费的...DeepSeek v4 pro 0813?!!"
 published: 2026-08-27 08:38:50
+updated: 2026-12-05
 description: "NVIDIA NIM 平台刚刚上线了 DeepSeek 最新旗舰 deepseek-v4-pro-0813，完全免费可用！实测延迟约1秒、吞吐可达 150 t/s，速度极佳；另外附上我的公益中转站，80个key免注册直接爽用"
 keywords: ["DeepSeek", "NVIDIA NIM", "deepseek-v4-pro-0813", "免费AI", "免费API"]
 tags: ["AI", "白嫖"]

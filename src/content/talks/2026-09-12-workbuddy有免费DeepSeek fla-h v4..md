@@ -1,6 +1,7 @@
 ---
 title: "workbuddy有免费DeepSeek flash v4.1了？！！"
 date: "2026-09-12 11:46:25"
+updated: 2026-12-05
 ---
 
 ![image.png](https://img.upxuu.lcrworld.xyz/images/2026/9/12/20260912114648_166.png)

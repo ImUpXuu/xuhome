@@ -2,6 +2,7 @@
 title: 为什么upxuu 不发朋友圈
 keywords: ["朋友圈", "UpXuu", "随笔", "生活"]
 published: 2026-08-16 09:03:45
+updated: 2026-12-05
 category: 生活
 tags: []
 description: 表达了 upxuu 对于无法自由发朋友圈的气愤

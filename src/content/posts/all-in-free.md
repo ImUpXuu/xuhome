@@ -1,6 +1,7 @@
 ---
 title: "什么，都2026年了 你还在为ai模型付费？！盘点我用的免费api渠道"
 published: 2026-10-24 17:26:27
+updated: 2026-12-05
 description: "都 2026 年了还在为 AI 付费？盘点我长期在用的免费 API 渠道：NVIDIA NIM、AMD 公益平台、Token Juice、白嫖中转 LOVE API 和 1024 程序员节的 zcode 福利，顺便提一嘴昨天刚大规模封号的 workbuddy。"
 keywords: ["免费API", "白嫖", "NVIDIA NIM", "AMD Radeon Cloud", "Token Juice", "workbuddy", "zcode", "AI模型"]
 tags: []

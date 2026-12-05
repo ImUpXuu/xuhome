@@ -1,6 +1,7 @@
 ---
 title: "因为我余额要过期了免费给大家用longcat!"
 published: 2026-09-27 08:23:53
+updated: 2026-12-05
 keywords: ["LongCat", "AI", "API", "免费", "大模型", "反代", "白嫖"]
 description: "余额快过期又没地方用，索性把 LongCat-2.0 接了个反代免费开放给大家，附 BASE URL 和 API Key，缓存不计入用量，还有几十亿 token，快去薅！"
 tags: ["LongCat", "AI", "白嫖"]

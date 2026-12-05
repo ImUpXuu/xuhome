@@ -3,6 +3,7 @@ title: WorkBuddy AI 国际版 API 逆向全解析：把免费的 DeepSeek V4.1 F
 keywords: ["WorkBuddy", "DeepSeek V4.1 Flash", "API逆向", "Electron", "asar", "OpenAI兼容", "New API", "多账号token池", "Python"]
 description: 实测 WorkBuddy AI 国际版 v2.137.1：Electron 壳里藏着一个 CodeBuddy CLI sidecar，模型请求其实就是一个普通的 OpenAI 接口。附 asar 解包、token 收割、网关四个怪癖的完整解决方案，以及一个零依赖的 Python 代理（含 Web 控制台 + 多账号池）。
 published: 2026-10-11 17:40:00
+updated: 2026-12-05
 tags: ["逆向", "AI", "Python", "白嫖"]
 categories:
   - 技术

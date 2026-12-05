@@ -3,6 +3,7 @@ title: ZCode 静默上传事件技术复盘：一次仓库快照如何带走完�
 keywords: ["ZCode", "智谱", "ZCode静默上传", "AI编程工具", "数据安全", "Git历史", "隐私合规", "逆向分析", "阿里云OSS", "法律风险"]
 description: 2026 年 9 月 18 日智谱 ZCode 被曝登录态下静默打包工作区并上传完整 .git 历史。本文还原上传链路、快照构成与过滤逻辑，核对官方回应与流传说法，分析可能面临的法律风险，并给出自查与阻断方案。
 published: 2026-09-19 15:00:00
+updated: 2026-12-05
 slug: zcode-silent-git-upload-forensics
 tags: ["逆向", "数据安全", "AI"]
 categories:

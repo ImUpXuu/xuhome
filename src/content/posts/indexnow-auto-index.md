@@ -2,6 +2,7 @@
 title: 给博客接入 IndexNow + Bing 自动索引
 keywords: ["IndexNow", "Bing", "自动索引", "GitHub Actions"]
 published: 2026-05-03
+updated: 2026-12-05
 description: 通过 GitHub Actions 工作流，在文章更新时自动通知 Bing 爬取新内容，再也不用手动去 Bing Webmaster 提交了。
 image: ''
 tags: ["工具", "博客"]

@@ -1,6 +1,7 @@
 ---
 title: "已严肃在workbuddy运行Windows 10"
 date: "2026-11-08 21:36:06"
+updated: 2026-12-05
 ---
 
 crazy！ 这你敢想

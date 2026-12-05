@@ -1,6 +1,7 @@
 ---
 title: "开学了，博客又要何去何从"
 published: 2026-08-26 14:07:37
+updated: 2026-12-05
 description: "暑假结束新学期开始，盘点博客近期优化：韩国阿里云联通专线、Vercel 优选 IP 分流、华为云 DNS 地域解析、EdgeOne 图床，以及 Waline AI 评论审核小项目；展望 UPXUU.COM 的未来——更新随缘，但有多地监控 + DNS 自动切换保可用。"
 keywords: ["开学", "博客", "线路优化", "Vercel", "华为云DNS", "联通专线", "EdgeOne", "图床", "AI审核", "新学期"]
 tags: []
